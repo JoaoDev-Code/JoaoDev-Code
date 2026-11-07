@@ -28,7 +28,7 @@
 ╔══════════════════════════════════════════════════════════╗
 ║                  DEVELOPER PROFILE                       ║
 ╠══════════════════════════════════════════════════════════╣
-║ NAME       : João Paneto                                 ║
+║ NAME       : João arthur de Oliveira Paneto              ║
 ║ ROLE       : Aspiring Software Engineer                  ║
 ║ STATUS     : Learning & Building                         ║
 ║ EXPERIENCE : 2+ years exploring programming              ║
