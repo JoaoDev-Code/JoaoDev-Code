@@ -25,16 +25,16 @@
 # `> SYSTEM.IDENTITY`
 
 ```text
-                              ╔══════════════════════════════════════════════════════════╗
-                              ║                  DEVELOPER PROFILE                       ║
-                              ╠══════════════════════════════════════════════════════════╣
-                              ║ NAME       : João arthur de Oliveira Paneto              ║
-                              ║ ROLE       : Aspiring Software Engineer                  ║
-                              ║ STATUS     : Learning & Building                         ║
-                              ║ EXPERIENCE : 2+ years exploring programming              ║
-                              ║ MISSION    : Transform ideas into technology             ║
-                              ║ MODE       : ALWAYS LEARNING                             ║
-                              ╚══════════════════════════════════════════════════════════╝
+                                        ╔══════════════════════════════════════════════════════════╗
+                                        ║                  DEVELOPER PROFILE                       ║
+                                        ╠══════════════════════════════════════════════════════════╣
+                                        ║ NAME       : João arthur de Oliveira Paneto              ║
+                                        ║ ROLE       : Aspiring Software Engineer                  ║
+                                        ║ STATUS     : Learning & Building                         ║
+                                        ║ EXPERIENCE : 2+ years exploring programming              ║
+                                        ║ MISSION    : Transform ideas into technology             ║
+                                        ║ MODE       : ALWAYS LEARNING                             ║
+                                        ╚══════════════════════════════════════════════════════════╝
 ```
 
 ## `> SOBRE_MIM`
