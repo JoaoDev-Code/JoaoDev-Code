@@ -25,16 +25,16 @@
 # `> SYSTEM.IDENTITY`
 
 ```text
-╔══════════════════════════════════════════════════════════╗
-║                  DEVELOPER PROFILE                       ║
-╠══════════════════════════════════════════════════════════╣
-║ NAME       : João arthur de Oliveira Paneto              ║
-║ ROLE       : Aspiring Software Engineer                  ║
-║ STATUS     : Learning & Building                         ║
-║ EXPERIENCE : 2+ years exploring programming              ║
-║ MISSION    : Transform ideas into technology             ║
-║ MODE       : ALWAYS LEARNING                             ║
-╚══════════════════════════════════════════════════════════╝
+                    ╔══════════════════════════════════════════════════════════╗
+                    ║                  DEVELOPER PROFILE                       ║
+                    ╠══════════════════════════════════════════════════════════╣
+                    ║ NAME       : João arthur de Oliveira Paneto              ║
+                    ║ ROLE       : Aspiring Software Engineer                  ║
+                    ║ STATUS     : Learning & Building                         ║
+                    ║ EXPERIENCE : 2+ years exploring programming              ║
+                    ║ MISSION    : Transform ideas into technology             ║
+                    ║ MODE       : ALWAYS LEARNING                             ║
+                    ╚══════════════════════════════════════════════════════════╝
 ```
 
 ## `> SOBRE_MIM`
@@ -81,16 +81,13 @@ Frontend:
 
 Programming:
   - Logic Programming
-  - Python
 
 Backend:
   - Node.js
-  - APIs
-  - Authentication
+  - PhP
 
 Database:
   - MySQL
-  - MongoDB
 
 Workflow:
   - Git
@@ -209,25 +206,6 @@ SYSTEM MESSAGE:
 
 ---
 
-# `> GITHUB_ANALYTICS`
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=FFFFFF"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF"/>
-
-</div>
-
-
 # `> CONNECT`
 
 <div align="center">
@@ -253,15 +231,15 @@ SYSTEM MESSAGE:
 ### `> SYSTEM.SHUTDOWN`
 
 ```text
-                                           ╭────────────────────────────────────────────╮
-                                           │                                            │
-                                           │       THANK YOU FOR VISITING MY PROFILE    │
-                                           │                                            │
-                                           │       CODE • CREATE • LEARN • EVOLVE       │
-                                           │                                            │
-                                           │             [ SYSTEM ONLINE ]              │
-                                           │                                            │
-                                           ╰────────────────────────────────────────────╯
+                                    ╭────────────────────────────────────────────╮
+                                    │                                            │
+                                    │       THANK YOU FOR VISITING MY PROFILE    │
+                                    │                                            │
+                                    │       CODE • CREATE • LEARN • EVOLVE       │
+                                    │                                            │
+                                    │             [ SYSTEM ONLINE ]              │
+                                    │                                            │
+                                    ╰────────────────────────────────────────────╯
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:111827,100:050505&height=100&section=footer"/>
