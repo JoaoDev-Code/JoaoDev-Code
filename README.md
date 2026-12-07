@@ -140,20 +140,6 @@ Personal portfolio focused on programming, technology and software engineering.
 
 <td width="50%" valign="top">
 
-### 🐍 Python Projects
-
-Collection of projects created to practice programming logic and automation.
-
-**Stack**
-`Python`
-
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://img.shields.io/badge/EXPLORE-00f5ff?style=for-the-badge&logo=python&logoColor=black"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
 
 ### ⚡ JavaScript Lab
 
