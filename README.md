@@ -39,13 +39,11 @@
 
 ## `> SOBRE_MIM`
 
-Olá! Eu sou **João Arthur de Oliveira Paneto**, desenvolvedor em formação apaixonado por tecnologia, programação e criação de projetos.
+Estudante de Tecnologia da Informação, com foco em Desenvolvimento Web e Programação.
 
-Minha jornada começou com **HTML**, quando descobri que era possível transformar ideias em interfaces reais através do código.
+Conhecimentos em HTML5, CSS3, JavaScript, lógica de programação, desenvolvimento front-end e manipulação do DOM. Em formação em PHP, desenvolvimento back-end, banco de dados, redes de computadores e Git/GitHub.
 
-Desde então, venho explorando diferentes áreas da programação e construindo projetos para evoluir minhas habilidades na prática.
-
-Atualmente, meu objetivo é me tornar um **Software Engineer**, aprofundando meus conhecimentos em desenvolvimento Web, lógica de programação, Backend, bancos de dados e novas tecnologias.
+Busco minha primeira oportunidade profissional em TI, com interesse em desenvolvimento de software, aplicações web e aprimoramento de habilidades técnicas.
 
 > `"The future is built one line of code at a time."`
 
