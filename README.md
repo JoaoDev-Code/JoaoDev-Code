@@ -55,15 +55,15 @@ Busco minha primeira oportunidade profissional em TI, com interesse em desenvolv
 
 ### `FrontEnd`
 
-<img src="<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
 ### `BackEnd`
 
-<img src="<img src="https://skillicons.dev/icons?i=php,mysql,python&theme=dark" />"/>
+<img src="https://skillicons.dev/icons?i=php,mysql,python&theme=dark" />
 
 ### `TOOLS`
 
-<img src="<img src="https://skillicons.dev/icons?i=vscode,git,github,windows,figma&theme=dark" />"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,windows,figma&theme=dark" />
 
 </div>
 
