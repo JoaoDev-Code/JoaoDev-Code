@@ -53,17 +53,17 @@ Busco minha primeira oportunidade profissional em TI, com interesse em desenvolv
 
 <div align="center">
 
-### `LANGUAGES`
+### `FrontEnd`
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark"/>
+<img src="<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />"/>
 
-### `DATABASE & BACKEND`
+### `BackEnd`
 
-<img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=dark"/>
+<img src="<img src="https://skillicons.dev/icons?i=php,mysql,python&theme=dark" />"/>
 
 ### `TOOLS`
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,vercel,figma&theme=dark"/>
+<img src="<img src="https://skillicons.dev/icons?i=vscode,git,github,windows,figma&theme=dark" />"/>
 
 </div>
 
@@ -127,7 +127,6 @@ Personal portfolio focused on programming, technology and software engineering.
 `HTML` `CSS` `JavaScript`
 
 <a href="https://github.com/SEU_USUARIO">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00f5ff?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </td>
@@ -147,7 +146,6 @@ Experiments and projects created while learning JavaScript.
 `JavaScript` `HTML` `CSS`
 
 <a href="(https://joaodev-code.github.io/Desconto-Inteligente/)">
-<img src="https://img.shields.io/badge/EXPLORE-00f5ff?style=for-the-badge&logo=javascript&logoColor=black"/>
 </a>
 
 </td>
@@ -157,38 +155,6 @@ Experiments and projects created while learning JavaScript.
 
 </div>
 
----
-
-# `> MISSION_CONTROL`
-
-```bash
-$ systemctl status developer
-
-● developer.service - João Paneto
-   Loaded: active
-   Status: ONLINE
-
-[✓] Improve programming logic
-[✓] Build real-world projects
-[→] Master HTML & CSS
-[→] Advance JavaScript
-[→] Learn Python
-[→] Explore Backend development
-[→] Learn databases
-[→] Build complete applications
-[→] Become a Software Engineer
-
-$ ./future.sh
-
-> KEEP_LEARNING()
-> KEEP_BUILDING()
-> KEEP_EVOLVING()
-
-SYSTEM MESSAGE:
-"Consistency > Motivation"
-```
-
----
 
 # `> CONNECT`
 
