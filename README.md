@@ -100,7 +100,7 @@ Personal portfolio focused on programming, technology and software engineering.
 **Stack**
 `HTML` `CSS` `JavaScript`
 
-<a href="[https://github.com/SEU_USUARIO](https://joaodev-code.github.io/portfolio-web/)">
+<a href="(https://joaodev-code.github.io/portfolio-web/)">
 </a>
 
 # `> CONNECT`
