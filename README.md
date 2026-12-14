@@ -104,7 +104,7 @@ Workflow:
 <br>
 
 <a href="https://joaodev-code.github.io/portfolio-web/">
-<img src="https://img.shields.io/badge/ACCESS%20PORTFOLIO-00F5FF?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/ACCESS%20PORTFOLIO-0B1F3A?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=0B1F3A" />
 </a>
 
 </div>
