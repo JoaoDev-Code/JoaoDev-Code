@@ -146,7 +146,7 @@ Experiments and projects created while learning JavaScript.
 **Stack**
 `JavaScript` `HTML` `CSS`
 
-<a href="[https://github.com/SEU_USUARIO](https://joaodev-code.github.io/Desconto-Inteligente/)">
+<a href="(https://joaodev-code.github.io/Desconto-Inteligente/)">
 <img src="https://img.shields.io/badge/EXPLORE-00f5ff?style=for-the-badge&logo=javascript&logoColor=black"/>
 </a>
 
