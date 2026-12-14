@@ -63,7 +63,7 @@ Busco minha primeira oportunidade profissional em TI, com interesse em desenvolv
 
 ### `TOOLS`
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,windows,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma&theme=dark" />
 
 </div>
 
