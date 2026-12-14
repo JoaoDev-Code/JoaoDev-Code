@@ -93,32 +93,6 @@ Workflow:
   - VS Code
 ```
 
----
-
-# `> FEATURED_PROJECTS`
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🚗 AutoPrime Vehicles
-
-Website concept for a local automotive store.
-
-**Stack**
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00f5ff?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
 ### 💻 Tech Portfolio
 
 Personal portfolio focused on programming, technology and software engineering.
@@ -126,35 +100,8 @@ Personal portfolio focused on programming, technology and software engineering.
 **Stack**
 `HTML` `CSS` `JavaScript`
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="[https://github.com/SEU_USUARIO](https://joaodev-code.github.io/portfolio-web/)">
 </a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-
-### Desconto Inteligente
-
-Experiments and projects created while learning JavaScript.
-
-**Stack**
-`JavaScript` `HTML` `CSS`
-
-<a href="(https://joaodev-code.github.io/Desconto-Inteligente/)">
-</a>
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
 
 # `> CONNECT`
 
