@@ -93,15 +93,21 @@ Workflow:
   - VS Code
 ```
 
-### 💻 Tech Portfolio
+# `> TECH_PORTFOLIO`
 
-Personal portfolio focused on programming, technology and software engineering.
+<div align="center">
 
-**Stack**
+**Personal portfolio focused on programming, technology and software engineering.**
+
 `HTML` `CSS` `JavaScript`
 
-<a href="(https://joaodev-code.github.io/portfolio-web/)">
+<br>
+
+<a href="https://joaodev-code.github.io/portfolio-web/">
+<img src="https://img.shields.io/badge/ACCESS%20PORTFOLIO-00F5FF?style=for-the-badge&logo=github&logoColor=black" />
 </a>
+
+</div>
 
 # `> CONNECT`
 
