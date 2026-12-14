@@ -103,7 +103,7 @@ Workflow:
 
 <br>
 
-<a href="[[https://joaodev-code.github.io/portfolio-web/](https://github.com/JoaoDev-Code/portfolio.git)](https://joaodev-code.github.io/portfolio/)">
+<a href="https://joaodev-code.github.io/portfolio/">
 <img src="https://img.shields.io/badge/ACCESS%20PORTFOLIO-0B1F3A?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=0B1F3A" />
 </a>
 
